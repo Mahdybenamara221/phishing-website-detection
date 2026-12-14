@@ -3,3 +3,5 @@ data/
 __pycache__/
 .DS_Store
 .~lock*
+build_report.py
+build_notebook.py
