@@ -63,8 +63,12 @@ r.bold, r.font.size, r.font.color.rgb = True, Pt(16), RGBColor(0x1F, 0x3A, 0x5F)
 t.paragraph_format.space_after = Pt(0)
 s = doc.add_paragraph()
 s.alignment = WD_ALIGN_PARAGRAPH.CENTER
-s.add_run("Technical report — Project 2, Deep Learning Projects for Cybersecurity  ·  Mahdi Ben Amara  ·  December 2026").italic = True
-s.paragraph_format.space_after = Pt(4)
+s.add_run("Technical report — Project 2, Deep Learning Projects for Cybersecurity  ·  December 2026").italic = True
+s.paragraph_format.space_after = Pt(0)
+a = doc.add_paragraph()
+a.alignment = WD_ALIGN_PARAGRAPH.CENTER
+a.add_run("Mahdi Ben Amara & Iyed Ben Aissa").bold = True
+a.paragraph_format.space_after = Pt(4)
 
 # ------------------------------------------------------------------ 1
 doc.add_heading("1. Objective and data", level=1)
@@ -114,8 +118,8 @@ bullet(" With 880 test rows, one split can be lucky. The whole pipeline (split, 
 # ------------------------------------------------------------------ figures
 tbl = doc.add_table(rows=2, cols=2)
 tbl.alignment = WD_TABLE_ALIGNMENT.CENTER
-tbl.cell(0, 0).paragraphs[0].add_run().add_picture(FIG + "loss_curve.png", width=Cm(6.9))
-tbl.cell(0, 1).paragraphs[0].add_run().add_picture(FIG + "fig5_cell37.png", width=Cm(7.9))
+tbl.cell(0, 0).paragraphs[0].add_run().add_picture(FIG + "loss_curve.png", width=Cm(6.3))
+tbl.cell(0, 1).paragraphs[0].add_run().add_picture(FIG + "fig5_cell37.png", width=Cm(7.3))
 for c in (0, 1):
     tbl.cell(0, c).paragraphs[0].alignment = WD_ALIGN_PARAGRAPH.CENTER
 cap = tbl.cell(1, 0).merge(tbl.cell(1, 1)).paragraphs[0]

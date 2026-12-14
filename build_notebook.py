@@ -21,6 +21,8 @@ md(r"""
 
 **Project 2 — Deep Learning Projects for Cybersecurity**
 
+**Authors:** Mahdi Ben Amara & Iyed Ben Aissa
+
 **Goal.** Decide whether a website is **phishing** or **legitimate** from 30 properties of its URL, domain and page
 (SSL state, URL length, age of the domain, …), and find out **which properties matter most**.
 

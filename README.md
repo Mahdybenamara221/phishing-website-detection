@@ -2,6 +2,8 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mahdybenamara221/phishing-website-detection/blob/main/phishing_detection.ipynb)
 
+**Authors:** Mahdi Ben Amara & Iyed Ben Aissa
+
 Project 2 of *Deep Learning Projects for Cybersecurity*: classify websites as phishing or legitimate from 30 URL, domain and page properties ([UCI Phishing Websites](https://archive.ics.uci.edu/dataset/327/phishing+websites)), and find which properties matter most.
 
 | File | Content |
